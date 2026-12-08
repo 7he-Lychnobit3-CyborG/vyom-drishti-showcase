@@ -31,6 +31,12 @@ VYOM-DRISHTI is a tactical console built around an interactive 3D model of a dro
 
 ![Chase camera](chase-camera.jpg)
 
+## Demo videos
+Screen recordings of an earlier build, controlled with hand gestures through the webcam (no audio):
+
+• [▶ Short clip (9 s)](demo-short.mp4)<br>
+• [▶ Full demo (1 min 43 s)](demo-full.mp4)
+
 ## Technology
 HTML, JavaScript, Python, interactive 3D rendering, webcam hand tracking, Vercel
 
